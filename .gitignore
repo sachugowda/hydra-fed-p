@@ -1,0 +1,5 @@
+*.parquet
+*.geojson
+*.GeoJSON
+.ipynb_checkpoints/
+__pycache__/
