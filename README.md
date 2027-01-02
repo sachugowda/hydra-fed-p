@@ -26,7 +26,7 @@ Ditto, and a similarity-weighted personalized aggregation (notebook 10).
 | 10 | `10_hydrofed_p` | Similarity-weighted aggregation, tau sweep and diagnostics |
 | 11 | `11_unseen_district_generalization` | Zero-shot and few-shot tests on the 4 held-out districts |
 | 12 | `12_modality_ablation` | Effect of rainfall, aquifer, basin and tank features |
-| 13 | `13_multiseed_sweep` | Local, Centralized, FedAvg, FedProx, HydroFed-P over seeds 42, 1-5 (mean +/- std, paired per-district gaps) |
+| 13 | `13_multiseed_sweep` | Local, Centralized, FedAvg, FedProx, HydroFed-P over seeds 42, 1-5 (mean +/- std, paired per-district gaps). **v2:** invalid readings (gwl > 0 m) removed before lags, per-district target scaling, persistence baseline |
 
 ## Data
 
